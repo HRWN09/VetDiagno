@@ -1,0 +1,10 @@
+backend/.env.local
+frontend-react/.env.local
+backend/.deps_installed
+backend/vetdiagno.db
+ml_model/model.pkl
+frontend-react/dist/
+frontend-react/node_modules/
+__pycache__/
+*.pyc
+*.pkl
