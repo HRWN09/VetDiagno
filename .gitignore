@@ -13,3 +13,5 @@ __pycache__/
 *.db
 .venv/
 .vscode/
+*.db-shm
+*.db-wal
