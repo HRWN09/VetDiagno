@@ -306,7 +306,7 @@ Heart Rate: 150 bpm
 
 ## 👥 Team & Credits
 
-**Developed by**: Herwin and Group  
+**Developed by**: Hrwn09 and Group  
 **Purpose**: Academic Research Project  
 **Year**: 2026  
 **Focus**: Machine Learning in Veterinary Medicine

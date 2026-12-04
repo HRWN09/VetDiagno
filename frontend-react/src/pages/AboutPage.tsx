@@ -19,7 +19,7 @@ export default function AboutPage() {
       <div className="col-span-3 max-md:col-span-1 flex flex-col items-center text-center gap-4 p-8 bg-white/[0.03] rounded-dock border border-white/10 transition-transform duration-[200ms] hover:-translate-y-2.5 hover:bg-white/[0.06]">
         <div className="text-5xl">👨‍⚕️</div>
         <h3 className="text-lg font-semibold">The Team</h3>
-        <p className="text-white/60">Developed by Herwin & Group. Pushing the boundaries of academic research in veterinary AI.</p>
+        <p className="text-white/60">Developed by Hrwn09 &amp; Group. Pushing the boundaries of academic research in veterinary AI.</p>
       </div>
     </div>
   )

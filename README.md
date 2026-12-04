@@ -113,4 +113,4 @@ docs/             Design notes and presentation material from the course
 
 ## Team
 
-Herwin and group, academic project, 2026.
+Hrwn09 and group, academic project, 2026.
