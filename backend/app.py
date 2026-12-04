@@ -631,4 +631,8 @@ if __name__ == '__main__':
     print('🌐 Frontend: http://localhost:5000')
     print('=' * 60)
     
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    # Debug mode and network exposure are opt-in. The Werkzeug debugger runs
+    # arbitrary Python, so it must never be reachable from other machines.
+    debug = os.getenv('FLASK_DEBUG', 'False').strip().lower() in ('1', 'true', 'yes')
+    host = os.getenv('FLASK_HOST', '127.0.0.1')
+    app.run(debug=debug, host=host, port=5000)
