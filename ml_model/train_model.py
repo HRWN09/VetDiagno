@@ -1,7 +1,7 @@
 """
 Animal Disease Prediction Model - Training Script
-Trains a machine learning model to predict animal diseases based on clinical symptoms
-Optimized for 98%+ accuracy
+Trains a machine learning model to predict animal diseases based on clinical symptoms.
+Soft-voting ensemble of Random Forest, Extra Trees and Gradient Boosting.
 """
 
 import sys
@@ -421,7 +421,9 @@ class AnimalDiseasePredictor:
                     feature_cols.append(col + '_binary')
             for symptom in self.symptom_mapping.keys():
                 col_name = f'has_{symptom.replace(" ", "_").lower()}'
-                if col_name in df_processed.columns:
+                # "Fever" maps to has_fever, which is already added above as a
+                # vitals feature; skip duplicates (newer scikit-learn rejects them).
+                if col_name in df_processed.columns and col_name not in feature_cols:
                     feature_cols.append(col_name)
             self.feature_columns = feature_cols
 
