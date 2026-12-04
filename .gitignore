@@ -8,3 +8,8 @@ frontend-react/node_modules/
 __pycache__/
 *.pyc
 *.pkl
+
+# Local runtime data and tooling
+*.db
+.venv/
+.vscode/
